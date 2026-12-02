@@ -4,7 +4,7 @@ from .validations import *
 
 
 def player_turn(player_cards, cards):
-    print(player_cards)
+    print_hand(player_cards)
     indx = get_index_cards()
     player_cards = throw_cards(player_cards, indx)
     player_cards = add_new_cards(player_cards, cards) 
@@ -24,3 +24,10 @@ def add_new_cards(player_cards, cards):
     return player_cards
         
     
+    
+    
+    
+def print_hand(hand):
+    for i in range(5):
+        print(f"[{i}] {hand[i]}", end=" ")
+    print()

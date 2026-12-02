@@ -7,3 +7,5 @@ def create_deck():
             cards.append((i, j))
     shuffle(cards)        
     return cards
+
+

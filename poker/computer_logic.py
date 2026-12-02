@@ -2,7 +2,6 @@
 
 
 def computer_turn(computer_cards, cards):
-    print(computer_cards, "before")
     if shape(computer_cards, cards):
         return computer_cards
     else:
@@ -26,7 +25,6 @@ def throw(list_index_unique, computer_cards):
 def get_cards(computer_cards, cards):
     for i in range(5 - len(computer_cards)):
         computer_cards.append(cards.pop())
-    print(computer_cards, "after")
     
     
 def shape(computer_cards, cards):
