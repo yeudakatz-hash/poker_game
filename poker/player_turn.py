@@ -1,3 +1,7 @@
+from .validations import *
+
+
+
 
 def player_turn(player_cards, cards):
     print(player_cards)
@@ -5,6 +9,7 @@ def player_turn(player_cards, cards):
     player_cards = throw_cards(player_cards, indx)
     player_cards = add_new_cards(player_cards, cards) 
     print(player_cards)
+    return player_cards
 
 
 def throw_cards(player_cards, indx):
